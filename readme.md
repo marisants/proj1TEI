@@ -1,1 +1,1 @@
-olá galera
+olá galera, tchau galera
